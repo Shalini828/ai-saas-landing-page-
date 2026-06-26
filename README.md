@@ -4,7 +4,7 @@ A modern, responsive AI SaaS landing page built with **React**, **Vite**, and **
 
 ## 🌐 Live Demo
 
-ai-saas-landing-page-eta.vercel.app
+[ai-saas-landing-page-eta.vercel.app](https://ai-saas-landing-page-eta.vercel.app/)
 
 ---
 
